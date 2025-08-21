@@ -1,0 +1,238 @@
+{
+  "bbox": [
+    76.955801,
+    10.996684,
+    77.342672,
+    11.182382
+  ],
+  "routes": [
+    {
+      "summary": {
+        "distance": 59878.9,
+        "duration": 2915.3
+      },
+      "segments": [
+        {
+          "distance": 59878.9,
+          "duration": 2915.3,
+          "steps": [
+            {
+              "distance": 222.1,
+              "duration": 26.7,
+              "type": 11,
+              "instruction": "Head east",
+              "name": "-",
+              "way_points": [
+                0,
+                4
+              ]
+            },
+            {
+              "distance": 225.8,
+              "duration": 12.5,
+              "type": 1,
+              "instruction": "Turn right onto Uthukuli Road, SH19A",
+              "name": "Uthukuli Road, SH19A",
+              "way_points": [
+                4,
+                7
+              ]
+            },
+            {
+              "distance": 676.8,
+              "duration": 28.7,
+              "type": 0,
+              "instruction": "Turn left onto Avinashi - Tirupur - Palladam - Pollachi, NH381",
+              "name": "Avinashi - Tirupur - Palladam - Pollachi, NH381",
+              "way_points": [
+                7,
+                27
+              ]
+            },
+            {
+              "distance": 98.1,
+              "duration": 4.2,
+              "type": 7,
+              "instruction": "Enter the roundabout and take the 3rd exit onto Avinashi - Tirupur - Palladam - Pollachi, NH381",
+              "name": "Avinashi - Tirupur - Palladam - Pollachi, NH381",
+              "exit_number": 3,
+              "way_points": [
+                27,
+                32
+              ]
+            },
+            {
+              "distance": 10526.9,
+              "duration": 445.8,
+              "type": 12,
+              "instruction": "Keep left onto Avinashi - Tirupur - Palladam - Pollachi, NH381",
+              "name": "Avinashi - Tirupur - Palladam - Pollachi, NH381",
+              "way_points": [
+                32,
+                177
+              ]
+            },
+            {
+              "distance": 33591.2,
+              "duration": 1588.1,
+              "type": 0,
+              "instruction": "Turn left",
+              "name": "-",
+              "way_points": [
+                177,
+                464
+              ]
+            },
+            {
+              "distance": 7207.9,
+              "duration": 305.2,
+              "type": 13,
+              "instruction": "Keep right onto Coimbatore-Trichy Road, NH181",
+              "name": "Coimbatore-Trichy Road, NH181",
+              "way_points": [
+                464,
+                546
+              ]
+            },
+            {
+              "distance": 1211.0,
+              "duration": 87.2,
+              "type": 12,
+              "instruction": "Keep left",
+              "name": "-",
+              "way_points": [
+                546,
+                562
+              ]
+            },
+            {
+              "distance": 906.8,
+              "duration": 65.4,
+              "type": 1,
+              "instruction": "Turn right",
+              "name": "-",
+              "way_points": [
+                562,
+                587
+              ]
+            },
+            {
+              "distance": 1252.2,
+              "duration": 81.2,
+              "type": 12,
+              "instruction": "Keep left",
+              "name": "-",
+              "way_points": [
+                587,
+                612
+              ]
+            },
+            {
+              "distance": 521.9,
+              "duration": 31.3,
+              "type": 0,
+              "instruction": "Turn left onto Avinashi Road, SHU52",
+              "name": "Avinashi Road, SHU52",
+              "way_points": [
+                612,
+                620
+              ]
+            },
+            {
+              "distance": 424.1,
+              "duration": 30.5,
+              "type": 1,
+              "instruction": "Turn right onto Nethaji Road",
+              "name": "Nethaji Road",
+              "way_points": [
+                620,
+                622
+              ]
+            },
+            {
+              "distance": 1410.0,
+              "duration": 87.9,
+              "type": 0,
+              "instruction": "Turn left onto Kattor Road, SH162",
+              "name": "Kattor Road, SH162",
+              "way_points": [
+                622,
+                644
+              ]
+            },
+            {
+              "distance": 227.0,
+              "duration": 18.2,
+              "type": 12,
+              "instruction": "Keep left onto North Coimbatore - Ramanathapuram - Chettipalayam Road, SH162",
+              "name": "North Coimbatore - Ramanathapuram - Chettipalayam Road, SH162",
+              "way_points": [
+                644,
+                652
+              ]
+            },
+            {
+              "distance": 1377.1,
+              "duration": 102.4,
+              "type": 4,
+              "instruction": "Turn slight left onto Cross Cut Road, SH162",
+              "name": "Cross Cut Road, SH162",
+              "way_points": [
+                652,
+                679
+              ]
+            },
+            {
+              "distance": 0.0,
+              "duration": 0.0,
+              "type": 10,
+              "instruction": "Arrive at Cross Cut Road, SH162, on the left",
+              "name": "-",
+              "way_points": [
+                679,
+                679
+              ]
+            }
+          ]
+        }
+      ],
+      "bbox": [
+        76.955801,
+        10.996684,
+        77.342672,
+        11.182382
+      ],
+      "geometry": "{txbAmt`wMw@cFB]^e@rA_@HN`A|HT`AbB}@P_@?i@Me@MUKI_@GqAIgACa@DaEt@[NGH?PR|@H|@FbA^`F?VEL@FENODKCuBXQNoA\\SFgAh@m@Zm@`@gAt@c@^yApAmDlDcBzAuE`D_Br@gAZk@LYFi@N_Ab@cEdB_HvCOF_C`AsFzByBbAcBv@}NbGmDdAcCp@uCr@WJkDlAiDtAaChAoC|AsElC[P_CfBIFsClB_B~@WJ{B|@k@ViA|@wHhJa@f@[^oA|AkDjEs@j@gBnAuA|@oAv@{Av@a@R_EpAuBlAqAjAIFeBh@q@NuBf@aALQBkATu@Nq@XaChAiB`Aq@`@k@l@gB~BaCvDq@`Ay@jAoArAMJeBv@qBj@gCh@kB`Ao@p@iAjAYdAFnEFpBBrAU|@s@Vm@DuB@yBEsCKc@GqD}@kAQyASoAOg@Kq@IcD_@}JLuDNgAJ{Ax@{NdIOHIDaCx@_Bl@_@Zm@d@{BhDeCtDyBdDqAbB_F~FuAnBgApBkAzBeB`DgBnBONuBvBaD|CmAfAgAr@SJe@X[TiA~@mGpJ}ClDoAnAkIzEyAnASRsBhDgArBkBvCcC|DaBpD}@dDSr@qA~F~Aj@jLvB|AXdI~A\\NTh@pAp@jAx@~@`A|@jAfAhCf@dCtDlXrG`e@d@zDFhCCnAGt@S~A}@jEiGbVaDjMg@|CO~CCvA@hMEzBKjBy@|JCXg@fGIbBAnBDjXAdGAfRBnBPjBJl@Z|A`@hAh@fAh@`AxFzHxAjBlFhGpChCvDhDdBdBhAnAjA~AfBxB~@lA`CbCnDdD\\Zr@x@dHhGpBjBv@z@pAdB~DdG|@lA`AfAlCjClE`ElAzAj@t@v@fAdCdEdFtKn@`Bv@bChAhDl@vAhHvOlAdCfBxDlDtG|@lAj@d@VXz@l@lQvJbAj@tKzGxC~AhGjCPH~@`@lF~CjDbBnA`@`BXbAPvF^zBR|BXxAXzA`@lBn@nCrAzA`AhItGdDxB^PlEbChGfDxB`A`A\\nAVxEf@dF|@~CjAxAv@jAt@jExD~@fAVXnB`CjEfHzCfFfA|AnGxIfDrET\\vEdHdFdIjBlC\\f@jClCtHlGfAv@ZV~@n@~AdAzBfAzAl@tDpAjCfAv@`@xAz@jA|@fB`B`@b@`DvEnApB|@xAj@bApD|FrAvBr@hAz@nAxAvChA`DX~@~@vDJ^pAfEt@fB\\r@~DjH\\n@p@xAbApCr@hClBdIDR`BtGnClLzAtEjBjEbBvC|AbDZx@f@hBh@|CtA`Ej@rAf@fAzCdHbA~B~BvFb@|AV`A^hBjCpOBTdBjJpEbVtA`FrAjF`ArEFTrCpM~EjOdBbEHRhBpDpArBlMvSbBhCjBlD`EjHJPvB|DJPbCnEjDtGhBfDLRzOpYvJ`QvCnFT`@hBpDbF~IPZpDzGdHdMrJrPvAtCfKzTZn@rE~J`BdD`DtF`AxAbB`CfEdFfAxApEjFdArAt@z@f@d@f@h@rCjDp@z@~HpJvKdMhArAdAvAj@l@x@x@dBvArBnAb@Tp@XhBn@dAZbB\\`CXj[dCjFb@|CT`FZ`o@fEtAJ`Kp@|TpArDRjF\\nPbAlDRrOz@`EXdH\\NBx@DJ@rH^x@HbBZ~Ad@v@VrClA~Ap@jFtBr@\\rAh@n@XbEbBxEpB|@XzAh@nBz@XLPVxBpDzC|FrA~BrBrDfBlDn@vAt@fBFZNfAPp@jCtFVt@Pv@h@lGb@`GZtGp@~JDhA@hAGnAuDl[E^UbBYtBM|@E`@cAfGYnBK|AElB?r@DvBFhADn@h@`E\\jCx@bGRlAZ~Bb@`Df@rDXnBh@bDxAjKbAnHd@tDn@nHNdBb@jFLxA^`F\\xCDZ^lAt@fC?BRdAlArFZbD`@lDbBbNAZB\\RfDJtDPfDJpAb@xGFdBD~AZfFNjBJbB@N\\zE`@vEHv@b@|GDpA^dGFt@JTDb@P|EAdAGnASdDQbDGjCEnEGbD@~BBlKN|IALAZATm@D[BoB\\eDr@]FiAR_Dl@IBeB\\cDr@cAReB`@kATkCj@g@Ra@Zc@b@g@t@?J?HAJGHGDSBQGY@i@PyAz@WN{CxAiB`A_Ad@cB|@aCdAoBx@qCpAm@ZURORK^Gj@HfCEV[d@o@b@mAx@mDjCcAx@OJyDnCp@z@Vb@~@|A|@hBr@tAHRjAjCzClGWLyTfF~@zH@RIVQFkCP{Ff@m@Pg@f@IHk@`Aq@`CATLlARzCd@tID|@d@dLF|CChBIp@IXMJc@HOHWd@IX_@tBOtAKt@IP@nA@vAAxBEpBEvA?`@AT?\\?NAvBBtB@zA@`BFjC@\\@xC@fBB~@FlBH|AFtBF`C@z@@d@?lBBbEGtC",
+      "way_points": [
+        0,
+        679
+      ]
+    }
+  ],
+  "metadata": {
+    "attribution": "openrouteservice.org | OpenStreetMap contributors",
+    "service": "routing",
+    "timestamp": 1755751478693,
+    "query": {
+      "coordinates": [
+        [
+          77.3411,
+          11.1085
+        ],
+        [
+          76.9558,
+          11.0168
+        ]
+      ],
+      "profile": "driving-car",
+      "profileName": "driving-car",
+      "format": "json"
+    },
+    "engine": {
+      "version": "9.3.0",
+      "build_date": "2025-06-06T15:39:25Z",
+      "graph_date": "2025-08-17T11:38:17Z",
+      "osm_date": "2025-08-10T23:59:57Z"
+    }
+  }
+}

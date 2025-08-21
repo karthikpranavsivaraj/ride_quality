@@ -1,0 +1,6 @@
+html, body { height: 100%; margin: 0; }
+#map { height: calc(100% - 100px); }
+#controls { padding: 8px; background: #fafafa; border-bottom: 1px solid #ddd; }
+#controls .row { margin-bottom: 6px; }
+#controls label { width: 120px; display: inline-block; }
+#status { margin-left: 12px; color: #555; }

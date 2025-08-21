@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ride Quality Router</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="controls">
+    <div class="row">
+      <label>Start (lat, lon)</label>
+      <input id="start-lat" placeholder="11.0168" value="11.0168" />
+      <input id="start-lon" placeholder="76.9558" value="76.9558" />
+    </div>
+    <div class="row">
+      <label>End (lat, lon)</label>
+      <input id="end-lat" placeholder="11.1085" value="11.1085" />
+      <input id="end-lon" placeholder="77.3476" value="77.3476" />
+    </div>
+    <button id="route-btn">Get Routes</button>
+    <span id="status"></span>
+  </div>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
